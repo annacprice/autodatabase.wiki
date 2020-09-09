@@ -18,7 +18,7 @@ The directory containing the assemblies to be added to the database. Should cons
 are sorted into named directories for each taxon
 * **params.newDatabase**
 The directory where the results of the workflow will be saved. The default is `${baseDir}/results`.
-* **params.currentDatabase**
+* **params.previousDatabase**
 Autodatabase can build on top of the fasta files from a previous database build. If there is no previous database build then set to `null`
 
 ## Running the pipeline
@@ -29,6 +29,6 @@ nextflow run main.nf -profile [docker, singularity]
 ```
 The parameters can also be set on the command line like so
 ```
-nextflow run main.nf -profile [docker, singularity] --addFasta path/to/fasta --currentDatabase path/to/current/database --newDatabase path/for/output
+nextflow run main.nf -profile [docker, singularity] --addFasta path/to/fasta --previousDatabase path/to/previous/database --newDatabase path/for/output
 ```
 overriding `nextflow.config`
